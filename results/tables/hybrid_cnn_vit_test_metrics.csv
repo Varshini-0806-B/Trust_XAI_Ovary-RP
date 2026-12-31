@@ -1,0 +1,2 @@
+model_key,backbone_name,best_epoch,best_val_f1_macro,best_val_accuracy,test_samples,accuracy,precision_macro,recall_macro,f1_macro,precision_weighted,recall_weighted,f1_weighted,roc_auc_macro,roc_auc_weighted,mean_test_cnn_gate
+hybrid_cnn_vit,efficientnet_b0 + vit_small_patch16_224,19,0.5977618241163012,0.6968325791855203,221,0.7013574660633484,0.6222321483986231,0.6138512957630605,0.6141756680819181,0.6984280771485976,0.7013574660633484,0.6973536738525427,0.8736793954858549,0.909867888379985,0.5340916001958544

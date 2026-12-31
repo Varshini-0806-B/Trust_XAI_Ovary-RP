@@ -1,0 +1,126 @@
+{
+  "model_key": "vit_small",
+  "backbone_name": "vit_small_patch16_224",
+  "pretrained_cfg": {
+    "url": "https://storage.googleapis.com/vit_models/augreg/S_16-i21k-300ep-lr_0.001-aug_light1-wd_0.03-do_0.0-sd_0.0--imagenet2012-steps_20k-lr_0.03-res_224.npz",
+    "hf_hub_id": "timm/vit_small_patch16_224.augreg_in21k_ft_in1k",
+    "architecture": "vit_small_patch16_224",
+    "tag": "augreg_in21k_ft_in1k",
+    "custom_load": true,
+    "input_size": [
+      3,
+      224,
+      224
+    ],
+    "fixed_input_size": true,
+    "interpolation": "bicubic",
+    "crop_pct": 0.9,
+    "crop_mode": "center",
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "num_classes": 1000,
+    "first_conv": "patch_embed.proj",
+    "classifier": "head",
+    "license": "apache-2.0"
+  },
+  "model_cfg": {
+    "timm_name": "vit_small_patch16_224",
+    "pretrained": true,
+    "batch_size": 16,
+    "epochs": 20,
+    "learning_rate": 0.0003,
+    "backbone_lr_multiplier": 0.2,
+    "weight_decay": 0.01,
+    "scheduler": "cosine",
+    "min_lr": 1e-06,
+    "early_stopping_patience": 6,
+    "drop_rate": 0.25,
+    "drop_path_rate": 0.1
+  },
+  "classification_baselines": {
+    "class_weighted_loss": true,
+    "label_smoothing": 0.05,
+    "grad_clip_norm": 1.0
+  },
+  "data_cfg": {
+    "dataset_name": "MMOTU",
+    "primary_subset": "OTU_2d",
+    "catalog_path": "dataset/processed/mmotu_catalog.csv",
+    "splits_dir": "dataset/splits",
+    "image_size": 224,
+    "num_channels": 3,
+    "num_classes": 8,
+    "class_names": [
+      "Chocolate_Cyst",
+      "Serous_Cystadenoma",
+      "Teratoma",
+      "Theca_Cell_Tumor",
+      "Simple_Cyst",
+      "Normal_Ovary",
+      "Mucinous_Cystadenoma",
+      "High_Grade_Serous_Cystadenoma"
+    ],
+    "train_ratio": 0.7,
+    "val_ratio": 0.15,
+    "test_ratio": 0.15,
+    "near_duplicate_dhash_threshold": 4,
+    "batch_size": 16,
+    "num_workers": 0,
+    "pin_memory": false,
+    "use_weighted_sampler": false,
+    "preprocessing": {
+      "resize_mode": "direct",
+      "use_clahe": true,
+      "clahe_clip_limit": 2.0,
+      "clahe_tile_grid_size": [
+        8,
+        8
+      ],
+      "use_speckle_reduction": false,
+      "speckle_method": "bilateral",
+      "speckle_kernel_size": 5,
+      "min_std_threshold": 2.0,
+      "normalize_mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "normalize_std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "augmentation": {
+      "enabled": true,
+      "horizontal_flip_prob": 0.5,
+      "vertical_flip_prob": 0.0,
+      "rotation_limit": 15,
+      "scale_limit": [
+        0.9,
+        1.1
+      ],
+      "translate_limit": [
+        -0.05,
+        0.05
+      ],
+      "affine_prob": 0.7,
+      "random_resized_crop_prob": 0.35,
+      "random_resized_crop_scale": [
+        0.85,
+        1.0
+      ],
+      "brightness_limit": 0.12,
+      "contrast_limit": 0.12,
+      "brightness_contrast_prob": 0.5
+    }
+  }
+}

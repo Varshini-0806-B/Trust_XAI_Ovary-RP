@@ -1,0 +1,110 @@
+{
+  "model_key": "hybrid_cnn_vit",
+  "backbone_name": "efficientnet_b0 + vit_small_patch16_224",
+  "best_epoch": 19,
+  "best_val_f1_macro": 0.5977618241163012,
+  "best_val_accuracy": 0.6968325791855203,
+  "test_samples": 221,
+  "accuracy": 0.7013574660633484,
+  "precision_macro": 0.6222321483986231,
+  "recall_macro": 0.6138512957630605,
+  "f1_macro": 0.6141756680819181,
+  "precision_weighted": 0.6984280771485976,
+  "recall_weighted": 0.7013574660633484,
+  "f1_weighted": 0.6973536738525427,
+  "roc_auc_macro": 0.8736793954858549,
+  "roc_auc_weighted": 0.909867888379985,
+  "mean_test_cnn_gate": 0.5340916001958544,
+  "per_class_roc_auc": {
+    "Chocolate_Cyst": 0.952280701754386,
+    "Serous_Cystadenoma": 0.8955512572533849,
+    "Teratoma": 0.9652825836216841,
+    "Theca_Cell_Tumor": 0.9101331360946745,
+    "Simple_Cyst": 0.7374407582938387,
+    "Normal_Ovary": 0.8943370165745856,
+    "Mucinous_Cystadenoma": 0.8286585365853658,
+    "High_Grade_Serous_Cystadenoma": 0.8057511737089201
+  },
+  "confusion_matrix": [
+    [
+      39,
+      1,
+      1,
+      1,
+      2,
+      3,
+      2,
+      1
+    ],
+    [
+      4,
+      19,
+      5,
+      0,
+      1,
+      2,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      44,
+      0,
+      0,
+      3,
+      0,
+      2
+    ],
+    [
+      1,
+      1,
+      0,
+      9,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      0,
+      5,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      3,
+      1,
+      2,
+      30,
+      1,
+      1
+    ],
+    [
+      4,
+      4,
+      0,
+      1,
+      0,
+      1,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      2,
+      1,
+      1,
+      0,
+      3
+    ]
+  ]
+}

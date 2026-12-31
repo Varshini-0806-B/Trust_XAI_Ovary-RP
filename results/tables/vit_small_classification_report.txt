@@ -1,0 +1,14 @@
+                               precision    recall  f1-score   support
+
+               Chocolate_Cyst     0.8500    0.6800    0.7556        50
+           Serous_Cystadenoma     0.5294    0.5455    0.5373        33
+                     Teratoma     0.6825    0.8431    0.7544        51
+             Theca_Cell_Tumor     0.9091    0.7692    0.8333        13
+                  Simple_Cyst     0.4000    0.6000    0.4800        10
+                 Normal_Ovary     0.6765    0.5750    0.6216        40
+         Mucinous_Cystadenoma     0.4762    0.6250    0.5405        16
+High_Grade_Serous_Cystadenoma     0.3333    0.1250    0.1818         8
+
+                     accuracy                         0.6561       221
+                    macro avg     0.6071    0.5954    0.5881       221
+                 weighted avg     0.6694    0.6561    0.6542       221

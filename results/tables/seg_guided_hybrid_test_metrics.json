@@ -1,0 +1,122 @@
+{
+  "model_key": "seg_guided_hybrid",
+  "backbone_name": "shared efficientnet_b0 (orig+tumor) + vit_small_patch16_224",
+  "best_epoch": 15,
+  "best_val_f1_macro": 0.5653897333619943,
+  "best_val_accuracy": 0.6470588235294118,
+  "test_samples": 221,
+  "accuracy": 0.6515837104072398,
+  "precision_macro": 0.6421804531391396,
+  "recall_macro": 0.5711019556423969,
+  "f1_macro": 0.5833311241818762,
+  "precision_weighted": 0.6742804730441819,
+  "recall_weighted": 0.6515837104072398,
+  "f1_weighted": 0.6441168780910135,
+  "roc_auc_macro": 0.8698693306162277,
+  "roc_auc_weighted": 0.9016427847998876,
+  "mean_stream_weights": {
+    "cnn_orig": 0.005032252985984087,
+    "cnn_tumor": 0.9851736426353455,
+    "vit_orig": 0.009793905541300774
+  },
+  "segmentation_quality_impact_audit": {
+    "mean_seg_dice_correct": 0.8238,
+    "mean_seg_dice_wrong": 0.7778,
+    "acc_when_seg_dice_ge_070": 0.6648,
+    "count_seg_dice_ge_070": 179,
+    "acc_when_seg_dice_lt_070": 0.5952,
+    "count_seg_dice_lt_070": 42
+  },
+  "per_class_roc_auc": {
+    "Chocolate_Cyst": 0.9239766081871345,
+    "Serous_Cystadenoma": 0.8950676982591877,
+    "Teratoma": 0.9246828143021916,
+    "Theca_Cell_Tumor": 0.8960798816568047,
+    "Simple_Cyst": 0.8194312796208532,
+    "Normal_Ovary": 0.9080110497237569,
+    "Mucinous_Cystadenoma": 0.9338414634146341,
+    "High_Grade_Serous_Cystadenoma": 0.6578638497652582
+  },
+  "confusion_matrix": [
+    [
+      41,
+      0,
+      1,
+      0,
+      0,
+      4,
+      4,
+      0
+    ],
+    [
+      5,
+      19,
+      3,
+      2,
+      2,
+      0,
+      2,
+      0
+    ],
+    [
+      6,
+      1,
+      28,
+      1,
+      1,
+      12,
+      1,
+      1
+    ],
+    [
+      3,
+      1,
+      0,
+      6,
+      0,
+      3,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      5,
+      3,
+      0,
+      0
+    ],
+    [
+      4,
+      0,
+      1,
+      0,
+      1,
+      34,
+      0,
+      0
+    ],
+    [
+      2,
+      4,
+      1,
+      0,
+      0,
+      0,
+      9,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      2,
+      3,
+      0,
+      2
+    ]
+  ]
+}

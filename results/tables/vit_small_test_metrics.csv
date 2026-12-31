@@ -1,0 +1,2 @@
+model_key,backbone_name,best_epoch,best_val_f1_macro,best_val_accuracy,test_samples,accuracy,precision_macro,recall_macro,f1_macro,precision_weighted,recall_weighted,f1_weighted,roc_auc_macro,roc_auc_weighted
+vit_small,vit_small_patch16_224,14,0.6214592202784184,0.6923076923076923,221,0.6561085972850679,0.6071295942619472,0.5953528211984094,0.5880710788271668,0.669424577729076,0.6561085972850679,0.6542271383406266,0.9045306850374968,0.912660751436432

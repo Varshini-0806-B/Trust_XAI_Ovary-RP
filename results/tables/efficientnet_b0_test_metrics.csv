@@ -1,0 +1,2 @@
+model_key,backbone_name,best_epoch,best_val_f1_macro,best_val_accuracy,test_samples,accuracy,precision_macro,recall_macro,f1_macro,precision_weighted,recall_weighted,f1_weighted,roc_auc_macro,roc_auc_weighted
+efficientnet_b0,efficientnet_b0,10,0.6553439390681981,0.6968325791855203,221,0.6968325791855203,0.5962512824216565,0.6042359111476758,0.597992153364964,0.7101290711508995,0.6968325791855203,0.702150575629697,0.8834571760496892,0.9142299725559178

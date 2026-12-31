@@ -1,0 +1,201 @@
+project:
+  name: "Trust XAI Ovary 2.0"
+  title: "An Uncertainty-Aware Hybrid CNN-ViT Framework for Explainable Ovarian Tumor Diagnosis"
+  version: "0.1.0"
+  seed: 42
+  deterministic: true
+
+device:
+  preferred: "auto"  # "auto", "cpu", or "cuda"
+  cpu_threads: 8     # Benchmarked optimum on 12th Gen i7-1255U (10 cores / 12 threads)
+  use_amp: false     # Enable only when CUDA is available
+
+paths:
+  data_raw: "dataset/raw"
+  data_processed: "dataset/processed"
+  splits: "dataset/splits"
+  checkpoints: "checkpoints"
+  logs: "logs"
+  results_figures: "results/figures"
+  results_tables: "results/tables"
+  results_predictions: "results/predictions"
+  reports: "reports"
+
+data:
+  dataset_name: "MMOTU"
+  primary_subset: "OTU_2d"
+  catalog_path: "dataset/processed/mmotu_catalog.csv"
+  splits_dir: "dataset/splits"
+  image_size: 224
+  num_channels: 3
+  num_classes: 8
+  class_names:
+    - "Chocolate_Cyst"
+    - "Serous_Cystadenoma"
+    - "Teratoma"
+    - "Theca_Cell_Tumor"
+    - "Simple_Cyst"
+    - "Normal_Ovary"
+    - "Mucinous_Cystadenoma"
+    - "High_Grade_Serous_Cystadenoma"
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  near_duplicate_dhash_threshold: 4
+  batch_size: 16
+  num_workers: 0  # Safe default on Windows CPU; increase after benchmarking
+  pin_memory: false
+  use_weighted_sampler: false
+
+  preprocessing:
+    resize_mode: "direct"           # "direct" or "letterbox" (aspect-preserving pad)
+    use_clahe: true
+    clahe_clip_limit: 2.0
+    clahe_tile_grid_size: [8, 8]
+    use_speckle_reduction: false    # Optional bilateral/median despeckling
+    speckle_method: "bilateral"     # "bilateral" or "median"
+    speckle_kernel_size: 5
+    min_std_threshold: 2.0          # Quality check: reject flat/blank images
+    normalize_mean: [0.485, 0.456, 0.406]
+    normalize_std: [0.229, 0.224, 0.225]
+
+  augmentation:
+    enabled: true                   # Applied strictly to training split only
+    horizontal_flip_prob: 0.5
+    vertical_flip_prob: 0.0         # Disabled: ultrasound probe orientation is directional
+    rotation_limit: 15
+    scale_limit: [0.90, 1.10]
+    translate_limit: [-0.05, 0.05]
+    affine_prob: 0.7
+    random_resized_crop_prob: 0.35
+    random_resized_crop_scale: [0.85, 1.0]
+    brightness_limit: 0.12
+    contrast_limit: 0.12
+    brightness_contrast_prob: 0.5
+
+model:
+  cnn_backbone: "efficientnet_b0"         # Verified CNN baseline from timm
+  vit_backbone: "vit_small_patch16_224"   # Verified ViT baseline from timm
+  pretrained: true
+  fusion_type: "cross_attention_gated"
+  embed_dim: 256
+  num_attention_heads: 4
+  dropout: 0.30
+  drop_path: 0.10
+
+training:
+  epochs: 20
+  learning_rate: 0.0004
+  backbone_lr_multiplier: 0.15
+  weight_decay: 0.001
+  optimizer: "adamw"
+  scheduler: "cosine"
+  warmup_epochs: 2
+  min_lr: 0.000001
+  early_stopping_patience: 6
+  grad_clip_norm: 1.0
+  label_smoothing: 0.05
+  class_weighted_loss: true
+  batch_size: 16
+
+uncertainty:
+  mc_dropout_samples: 20
+  temperature_scaling: true
+  num_calibration_bins: 15
+  confidence_threshold: 0.75
+  predictive_entropy_threshold: 0.45
+  enable_abstention: true
+
+explainability:
+  gradcam_method: "gradcam++"
+  target_layer: "auto"
+  attention_rollout_head_fusion: "mean"
+  attention_rollout_discard_ratio: 0.9
+  shap_background_samples: 20
+  save_overlays: true
+
+logging:
+  level: "INFO"
+  log_to_file: true
+  log_filename: "trust_xai_ovary.log"
+
+application:
+  page_title: "Trust XAI Ovary 2.0"
+  default_checkpoint: "checkpoints/best_hybrid_model.pt"
+
+segmentation:
+  in_channels: 3
+  out_channels: 1
+  features: [16, 32, 64, 128, 256]  # 5-stage Attention U-Net (2.18M params, CPU-viable)
+  dropout: 0.10
+  batch_size: 16
+  epochs: 50
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  scheduler: "reduce_on_plateau"
+  scheduler_factor: 0.5
+  scheduler_patience: 3
+  min_lr: 0.000001
+  early_stopping_patience: 8
+  bce_weight: 0.5
+  dice_weight: 0.5
+  grad_clip_norm: 1.0
+  threshold: 0.5
+
+classification_baselines:
+  class_weighted_loss: true
+  label_smoothing: 0.05
+  grad_clip_norm: 1.0
+  models:
+    efficientnet_b0:
+      timm_name: "efficientnet_b0"
+      pretrained: true
+      batch_size: 16
+      epochs: 25
+      learning_rate: 0.0005
+      backbone_lr_multiplier: 0.3
+      weight_decay: 0.0001
+      scheduler: "cosine"
+      min_lr: 0.000001
+      early_stopping_patience: 7
+      drop_rate: 0.25
+      drop_path_rate: 0.1
+    vit_small:
+      timm_name: "vit_small_patch16_224"
+      pretrained: true
+      batch_size: 16
+      epochs: 20
+      learning_rate: 0.0003
+      backbone_lr_multiplier: 0.2
+      weight_decay: 0.01
+      scheduler: "cosine"
+      min_lr: 0.000001
+      early_stopping_patience: 6
+      drop_rate: 0.25
+      drop_path_rate: 0.1
+
+seg_guided_hybrid:
+  cnn_backbone: "efficientnet_b0"
+  vit_backbone: "vit_small_patch16_224"
+  pretrained: true
+  embed_dim: 256
+  num_attention_heads: 4
+  dropout: 0.30
+  drop_path: 0.10
+  tumor_focus:
+    bg_alpha: 0.30
+    prob_threshold: 0.50
+    context_margin: 0.20
+    dilate_kernel: 9
+  training:
+    batch_size: 16
+    epochs: 15
+    learning_rate: 0.0004
+    backbone_lr_multiplier: 0.15
+    weight_decay: 0.001
+    warmup_epochs: 2
+    min_lr: 0.000001
+    early_stopping_patience: 5
+    grad_clip_norm: 1.0
+    label_smoothing: 0.05
+    class_weighted_loss: true

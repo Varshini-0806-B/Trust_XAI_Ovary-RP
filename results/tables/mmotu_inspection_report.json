@@ -1,0 +1,680 @@
+{
+  "dataset": "MMOTU (Multi-Modality Ovarian Tumor Ultrasound)",
+  "raw_dir": "E:\\Research Project 2\\Trust_XAI_Ovary_2\\dataset\\raw\\MMOTU",
+  "total_images_all_subsets": 1639,
+  "class_names_mapping": {
+    "0": "Chocolate_Cyst",
+    "1": "Serous_Cystadenoma",
+    "2": "Teratoma",
+    "3": "Theca_Cell_Tumor",
+    "4": "Simple_Cyst",
+    "5": "Normal_Ovary",
+    "6": "Mucinous_Cystadenoma",
+    "7": "High_Grade_Serous_Cystadenoma"
+  },
+  "subsets": {
+    "OTU_2d": {
+      "subset": "OTU_2d",
+      "total_images": 1469,
+      "image_extensions": {
+        ".JPG": 1469
+      },
+      "image_modes": {
+        "RGB": 1469
+      },
+      "total_annotation_files": 4407,
+      "binary_masks_count": 1469,
+      "semantic_masks_count": 1469,
+      "double_binary_masks_count": 1469,
+      "other_masks_count": 0,
+      "binary_mask_pixel_values": [
+        0,
+        1
+      ],
+      "classification_samples": {
+        "train_cls_count": 1000,
+        "val_cls_count": 469,
+        "total_cls_count": 1469,
+        "train_txt_count": 1000,
+        "val_txt_count": 469,
+        "trainval_txt_count": 0,
+        "train_val_cls_overlap": []
+      },
+      "dimensions": {
+        "width_min": 302,
+        "width_max": 1135,
+        "width_median": 948.0,
+        "height_min": 266,
+        "height_max": 794,
+        "height_median": 537.0,
+        "unique_dimensions_count": 859,
+        "top_5_dimensions": [
+          {
+            "size": "958x534",
+            "count": 26
+          },
+          {
+            "size": "958x533",
+            "count": 20
+          },
+          {
+            "size": "958x535",
+            "count": 20
+          },
+          {
+            "size": "959x535",
+            "count": 19
+          },
+          {
+            "size": "958x532",
+            "count": 17
+          }
+        ]
+      },
+      "corrupted_files_count": 0,
+      "corrupted_files": [],
+      "missing_binary_masks": [],
+      "missing_semantic_masks": [],
+      "missing_labels": [],
+      "missing_images_from_cls": [],
+      "orphan_binary_masks": [],
+      "orphan_semantic_masks": [],
+      "size_mismatches": [],
+      "empty_binary_masks": [],
+      "palette_label_mismatches": [],
+      "exact_duplicate_groups": [],
+      "near_duplicate_pairs_dhash_le_4": [
+        {
+          "img_a": "100.JPG",
+          "img_b": "229.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "1032.JPG",
+          "img_b": "1104.JPG",
+          "hamming_distance": 0
+        },
+        {
+          "img_a": "1033.JPG",
+          "img_b": "1035.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "1036.JPG",
+          "img_b": "1039.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "1039.JPG",
+          "img_b": "252.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "1039.JPG",
+          "img_b": "253.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "1044.JPG",
+          "img_b": "536.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "1051.JPG",
+          "img_b": "1163.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "1051.JPG",
+          "img_b": "614.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "1064.JPG",
+          "img_b": "1065.JPG",
+          "hamming_distance": 1
+        },
+        {
+          "img_a": "1065.JPG",
+          "img_b": "1107.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "1065.JPG",
+          "img_b": "1156.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "1078.JPG",
+          "img_b": "1079.JPG",
+          "hamming_distance": 2
+        },
+        {
+          "img_a": "1094.JPG",
+          "img_b": "930.JPG",
+          "hamming_distance": 1
+        },
+        {
+          "img_a": "1097.JPG",
+          "img_b": "458.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "1097.JPG",
+          "img_b": "999.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "1098.JPG",
+          "img_b": "536.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "11.JPG",
+          "img_b": "9.JPG",
+          "hamming_distance": 1
+        },
+        {
+          "img_a": "1107.JPG",
+          "img_b": "423.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "1123.JPG",
+          "img_b": "1376.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "1123.JPG",
+          "img_b": "547.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "1128.JPG",
+          "img_b": "1129.JPG",
+          "hamming_distance": 2
+        },
+        {
+          "img_a": "1130.JPG",
+          "img_b": "603.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "114.JPG",
+          "img_b": "1298.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "114.JPG",
+          "img_b": "926.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "1146.JPG",
+          "img_b": "1297.JPG",
+          "hamming_distance": 2
+        },
+        {
+          "img_a": "115.JPG",
+          "img_b": "116.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "116.JPG",
+          "img_b": "1441.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "116.JPG",
+          "img_b": "926.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "1196.JPG",
+          "img_b": "1197.JPG",
+          "hamming_distance": 0
+        },
+        {
+          "img_a": "1198.JPG",
+          "img_b": "1202.JPG",
+          "hamming_distance": 2
+        },
+        {
+          "img_a": "120.JPG",
+          "img_b": "122.JPG",
+          "hamming_distance": 0
+        },
+        {
+          "img_a": "1218.JPG",
+          "img_b": "82.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "1218.JPG",
+          "img_b": "84.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "1241.JPG",
+          "img_b": "1304.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "1244.JPG",
+          "img_b": "623.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "1245.JPG",
+          "img_b": "1248.JPG",
+          "hamming_distance": 1
+        },
+        {
+          "img_a": "1249.JPG",
+          "img_b": "1250.JPG",
+          "hamming_distance": 2
+        },
+        {
+          "img_a": "1252.JPG",
+          "img_b": "1253.JPG",
+          "hamming_distance": 1
+        },
+        {
+          "img_a": "1268.JPG",
+          "img_b": "1269.JPG",
+          "hamming_distance": 0
+        },
+        {
+          "img_a": "1270.JPG",
+          "img_b": "1272.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "1274.JPG",
+          "img_b": "1275.JPG",
+          "hamming_distance": 1
+        },
+        {
+          "img_a": "1280.JPG",
+          "img_b": "1308.JPG",
+          "hamming_distance": 2
+        },
+        {
+          "img_a": "1284.JPG",
+          "img_b": "1310.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "1290.JPG",
+          "img_b": "1291.JPG",
+          "hamming_distance": 0
+        },
+        {
+          "img_a": "1290.JPG",
+          "img_b": "1292.JPG",
+          "hamming_distance": 0
+        },
+        {
+          "img_a": "1291.JPG",
+          "img_b": "1292.JPG",
+          "hamming_distance": 0
+        },
+        {
+          "img_a": "1311.JPG",
+          "img_b": "1312.JPG",
+          "hamming_distance": 2
+        },
+        {
+          "img_a": "1311.JPG",
+          "img_b": "1408.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "1333.JPG",
+          "img_b": "161.JPG",
+          "hamming_distance": 4
+        }
+      ],
+      "near_duplicate_pairs_total": 195
+    },
+    "OTU_3d": {
+      "subset": "OTU_3d",
+      "total_images": 170,
+      "image_extensions": {
+        ".JPG": 170
+      },
+      "image_modes": {
+        "RGB": 170
+      },
+      "total_annotation_files": 510,
+      "binary_masks_count": 170,
+      "semantic_masks_count": 170,
+      "double_binary_masks_count": 170,
+      "other_masks_count": 0,
+      "binary_mask_pixel_values": [
+        0,
+        1
+      ],
+      "classification_samples": {
+        "train_cls_count": 70,
+        "val_cls_count": 100,
+        "total_cls_count": 170,
+        "train_txt_count": 70,
+        "val_txt_count": 100,
+        "trainval_txt_count": 170,
+        "train_val_cls_overlap": []
+      },
+      "dimensions": {
+        "width_min": 330,
+        "width_max": 888,
+        "width_median": 553.0,
+        "height_min": 218,
+        "height_max": 657,
+        "height_median": 552.0,
+        "unique_dimensions_count": 154,
+        "top_5_dimensions": [
+          {
+            "size": "553x550",
+            "count": 3
+          },
+          {
+            "size": "553x553",
+            "count": 3
+          },
+          {
+            "size": "339x352",
+            "count": 2
+          },
+          {
+            "size": "556x552",
+            "count": 2
+          },
+          {
+            "size": "552x551",
+            "count": 2
+          }
+        ]
+      },
+      "corrupted_files_count": 0,
+      "corrupted_files": [],
+      "missing_binary_masks": [],
+      "missing_semantic_masks": [],
+      "missing_labels": [],
+      "missing_images_from_cls": [],
+      "orphan_binary_masks": [],
+      "orphan_semantic_masks": [],
+      "size_mismatches": [],
+      "empty_binary_masks": [],
+      "palette_label_mismatches": [],
+      "exact_duplicate_groups": [],
+      "near_duplicate_pairs_dhash_le_4": [
+        {
+          "img_a": "100.JPG",
+          "img_b": "156.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "100.JPG",
+          "img_b": "157.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "101.JPG",
+          "img_b": "161.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "102.JPG",
+          "img_b": "162.JPG",
+          "hamming_distance": 2
+        },
+        {
+          "img_a": "104.JPG",
+          "img_b": "164.JPG",
+          "hamming_distance": 1
+        },
+        {
+          "img_a": "105.JPG",
+          "img_b": "165.JPG",
+          "hamming_distance": 2
+        },
+        {
+          "img_a": "106.JPG",
+          "img_b": "166.JPG",
+          "hamming_distance": 1
+        },
+        {
+          "img_a": "107.JPG",
+          "img_b": "167.JPG",
+          "hamming_distance": 1
+        },
+        {
+          "img_a": "108.JPG",
+          "img_b": "168.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "110.JPG",
+          "img_b": "170.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "112.JPG",
+          "img_b": "113.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "118.JPG",
+          "img_b": "119.JPG",
+          "hamming_distance": 1
+        },
+        {
+          "img_a": "125.JPG",
+          "img_b": "126.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "128.JPG",
+          "img_b": "129.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "142.JPG",
+          "img_b": "143.JPG",
+          "hamming_distance": 2
+        },
+        {
+          "img_a": "146.JPG",
+          "img_b": "147.JPG",
+          "hamming_distance": 2
+        },
+        {
+          "img_a": "151.JPG",
+          "img_b": "98.JPG",
+          "hamming_distance": 1
+        },
+        {
+          "img_a": "152.JPG",
+          "img_b": "153.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "152.JPG",
+          "img_b": "99.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "156.JPG",
+          "img_b": "157.JPG",
+          "hamming_distance": 1
+        },
+        {
+          "img_a": "156.JPG",
+          "img_b": "158.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "157.JPG",
+          "img_b": "158.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "159.JPG",
+          "img_b": "160.JPG",
+          "hamming_distance": 2
+        },
+        {
+          "img_a": "30.JPG",
+          "img_b": "36.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "42.JPG",
+          "img_b": "43.JPG",
+          "hamming_distance": 2
+        },
+        {
+          "img_a": "42.JPG",
+          "img_b": "44.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "42.JPG",
+          "img_b": "48.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "43.JPG",
+          "img_b": "44.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "43.JPG",
+          "img_b": "48.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "47.JPG",
+          "img_b": "48.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "51.JPG",
+          "img_b": "52.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "51.JPG",
+          "img_b": "53.JPG",
+          "hamming_distance": 2
+        },
+        {
+          "img_a": "51.JPG",
+          "img_b": "54.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "52.JPG",
+          "img_b": "53.JPG",
+          "hamming_distance": 1
+        },
+        {
+          "img_a": "53.JPG",
+          "img_b": "54.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "55.JPG",
+          "img_b": "58.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "56.JPG",
+          "img_b": "59.JPG",
+          "hamming_distance": 1
+        },
+        {
+          "img_a": "66.JPG",
+          "img_b": "71.JPG",
+          "hamming_distance": 3
+        },
+        {
+          "img_a": "67.JPG",
+          "img_b": "70.JPG",
+          "hamming_distance": 0
+        },
+        {
+          "img_a": "67.JPG",
+          "img_b": "71.JPG",
+          "hamming_distance": 2
+        },
+        {
+          "img_a": "70.JPG",
+          "img_b": "71.JPG",
+          "hamming_distance": 2
+        },
+        {
+          "img_a": "78.JPG",
+          "img_b": "80.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "79.JPG",
+          "img_b": "80.JPG",
+          "hamming_distance": 1
+        },
+        {
+          "img_a": "84.JPG",
+          "img_b": "85.JPG",
+          "hamming_distance": 0
+        },
+        {
+          "img_a": "84.JPG",
+          "img_b": "88.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "85.JPG",
+          "img_b": "88.JPG",
+          "hamming_distance": 4
+        },
+        {
+          "img_a": "93.JPG",
+          "img_b": "94.JPG",
+          "hamming_distance": 3
+        }
+      ],
+      "near_duplicate_pairs_total": 47
+    }
+  },
+  "class_totals_by_subset": {
+    "OTU_2d": {
+      "Chocolate_Cyst": 336,
+      "Teratoma": 336,
+      "Normal_Ovary": 267,
+      "Serous_Cystadenoma": 219,
+      "Mucinous_Cystadenoma": 104,
+      "Theca_Cell_Tumor": 88,
+      "Simple_Cyst": 66,
+      "High_Grade_Serous_Cystadenoma": 53
+    },
+    "OTU_3d": {
+      "Serous_Cystadenoma": 40,
+      "Chocolate_Cyst": 35,
+      "Teratoma": 32,
+      "Theca_Cell_Tumor": 31,
+      "Simple_Cyst": 18,
+      "High_Grade_Serous_Cystadenoma": 9,
+      "Mucinous_Cystadenoma": 5
+    }
+  },
+  "cross_subset_exact_duplicates": [],
+  "patient_id_detection": {
+    "available_in_filenames_or_metadata": false,
+    "reason": "Files use sequential integer IDs (e.g., 1.JPG..1469.JPG) and text files contain only filename and integer class ID without patient or case identifiers."
+  },
+  "generated_artifacts": {
+    "catalog_csv": "dataset/processed/mmotu_catalog.csv",
+    "class_distribution_csv": "results/tables/mmotu_class_distribution.csv"
+  }
+}

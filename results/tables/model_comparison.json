@@ -1,0 +1,44 @@
+[
+  {
+    "display_name": "EfficientNet-B0",
+    "backbone": "efficientnet_b0",
+    "best_epoch": 10,
+    "best_val_f1_macro": 0.6553,
+    "best_val_accuracy": 0.6968,
+    "accuracy": 0.6968,
+    "precision_macro": 0.5963,
+    "recall_macro": 0.6042,
+    "f1_macro": 0.598,
+    "f1_weighted": 0.7022,
+    "roc_auc_macro": 0.8835,
+    "roc_auc_weighted": 0.9142
+  },
+  {
+    "display_name": "ViT-S/16",
+    "backbone": "vit_small_patch16_224",
+    "best_epoch": 14,
+    "best_val_f1_macro": 0.6215,
+    "best_val_accuracy": 0.6923,
+    "accuracy": 0.6561,
+    "precision_macro": 0.6071,
+    "recall_macro": 0.5954,
+    "f1_macro": 0.5881,
+    "f1_weighted": 0.6542,
+    "roc_auc_macro": 0.9045,
+    "roc_auc_weighted": 0.9127
+  },
+  {
+    "display_name": "Hybrid CNN-ViT",
+    "backbone": "efficientnet_b0 + vit_small_patch16_224",
+    "best_epoch": 19,
+    "best_val_f1_macro": 0.5978,
+    "best_val_accuracy": 0.6968,
+    "accuracy": 0.7014,
+    "precision_macro": 0.6222,
+    "recall_macro": 0.6139,
+    "f1_macro": 0.6142,
+    "f1_weighted": 0.6974,
+    "roc_auc_macro": 0.8737,
+    "roc_auc_weighted": 0.9099
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "checkpoint": "checkpoints\\seg_guided_hybrid_best.pt",
+  "mc_dropout_samples": 20,
+  "fitted_temperature": 1.1365443468093872,
+  "entropy_threshold": 1.2940505743026733,
+  "validation": {
+    "n_samples": 221,
+    "uncalibrated": {
+      "accuracy": 0.6470588235294118,
+      "ece": 0.08418181727374843,
+      "brier_score": 0.5221115928814741,
+      "nll": 1.2152173538640814,
+      "mean_predictive_entropy": 1.0683213472366333,
+      "mean_predictive_variance": 0.0032908592838793993,
+      "aurc": 0.21065411360099268
+    },
+    "calibrated": {
+      "accuracy": 0.6470588235294118,
+      "ece": 0.06870762161000281,
+      "brier_score": 0.5220023234062291,
+      "nll": 1.2067145878393875,
+      "mean_predictive_entropy": 1.2058556079864502,
+      "mean_predictive_variance": 0.002886833157390356,
+      "aurc": 0.21421031562933565
+    },
+    "threshold_selection": {
+      "threshold_metric": "predictive_entropy",
+      "entropy_threshold": 1.2940505743026733,
+      "selection_criterion": "validation_youden_j_with_min_coverage",
+      "min_coverage_constraint": 0.5,
+      "val_youden_j": 0.2984,
+      "val_error_recall_tpr": 0.641,
+      "val_false_flag_rate_fpr": 0.3427,
+      "val_coverage": 0.552,
+      "val_accepted_accuracy": 0.7705,
+      "val_flagged_error_rate": 0.5051,
+      "val_full_accuracy": 0.6471,
+      "elevated_uncertainty_message": "Prediction uncertainty is elevated. Expert review is recommended.",
+      "normal_uncertainty_message": "Prediction uncertainty is within the validation-calibrated range."
+    }
+  },
+  "test": {
+    "n_samples": 221,
+    "uncalibrated": {
+      "accuracy": 0.6561085972850679,
+      "ece": 0.1119415583383983,
+      "brier_score": 0.5181403748707006,
+      "nll": 1.1519422556351633,
+      "mean_predictive_entropy": 1.0643693208694458,
+      "mean_predictive_variance": 0.003134065307676792,
+      "aurc": 0.20756761863862536
+    },
+    "calibrated": {
+      "accuracy": 0.6561085972850679,
+      "ece": 0.11650947794925036,
+      "brier_score": 0.5177989126325399,
+      "nll": 1.1503638062445176,
+      "mean_predictive_entropy": 1.2016507387161255,
+      "mean_predictive_variance": 0.002741796663030982,
+      "aurc": 0.20735440151848167
+    },
+    "trust_mechanism": {
+      "entropy_threshold": 1.2940505743026733,
+      "test_coverage": 0.5746606334841629,
+      "test_accepted_count": 127,
+      "test_accepted_accuracy": 0.7559055118110236,
+      "test_flagged_count": 94,
+      "test_flagged_error_rate": 0.4787234042553192
+    }
+  }
+}

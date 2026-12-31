@@ -1,0 +1,86 @@
+{
+  "dataset": "MMOTU",
+  "primary_subset": "OTU_2d",
+  "seed": 42,
+  "target_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "actual_counts": {
+    "train": 1027,
+    "val": 221,
+    "test": 221
+  },
+  "actual_percentages": {
+    "train": 69.91,
+    "val": 15.04,
+    "test": 15.04
+  },
+  "total_images": 1469,
+  "near_duplicate_grouping": {
+    "method": "64-bit dHash connected components",
+    "hamming_threshold": 4,
+    "num_groups": 1289,
+    "multi_image_groups": 124,
+    "max_group_size": 16
+  },
+  "patient_id_limitation": "Original MMOTU files contain no patient IDs; near-duplicate dHash clustering prevents visually similar same-scan frames from crossing splits.",
+  "per_class_distribution": {
+    "0_Chocolate_Cyst": {
+      "total": 336,
+      "train": 236,
+      "val": 50,
+      "test": 50
+    },
+    "1_Serous_Cystadenoma": {
+      "total": 219,
+      "train": 153,
+      "val": 33,
+      "test": 33
+    },
+    "2_Teratoma": {
+      "total": 336,
+      "train": 235,
+      "val": 50,
+      "test": 51
+    },
+    "3_Theca_Cell_Tumor": {
+      "total": 88,
+      "train": 61,
+      "val": 14,
+      "test": 13
+    },
+    "4_Simple_Cyst": {
+      "total": 66,
+      "train": 46,
+      "val": 10,
+      "test": 10
+    },
+    "5_Normal_Ovary": {
+      "total": 267,
+      "train": 187,
+      "val": 40,
+      "test": 40
+    },
+    "6_Mucinous_Cystadenoma": {
+      "total": 104,
+      "train": 72,
+      "val": 16,
+      "test": 16
+    },
+    "7_High_Grade_Serous_Cystadenoma": {
+      "total": 53,
+      "train": 37,
+      "val": 8,
+      "test": 8
+    }
+  },
+  "leakage_audit": {
+    "sample_overlaps_count": 0,
+    "group_overlaps_count": 0,
+    "cross_split_near_duplicates_count": 0,
+    "cross_split_near_duplicates": []
+  },
+  "external_ceus_images": 170
+}

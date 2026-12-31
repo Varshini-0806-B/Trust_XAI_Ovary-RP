@@ -1,0 +1,32 @@
+# CPU-only PyTorch wheel index (matches verified environment without NVIDIA/CUDA GPU)
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Core Deep Learning & Vision
+torch==2.15.0+cpu
+torchvision==0.29.2+cpu
+timm==1.0.32
+
+# Image Processing & Augmentation
+opencv-python==5.1.0.95
+albumentations==2.0.8
+pillow==13.0.0
+
+# Scientific Computing & Metrics
+numpy==2.5.4
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.10.0
+matplotlib==3.11.2
+
+# Explainability (XAI)
+shap==0.54.1
+grad-cam==1.5.7
+
+# Application, Download & Configuration
+streamlit==1.68.0
+pyyaml==6.0.4
+tqdm==4.66.5
+gdown==6.5.2
+
+# Testing
+pytest==9.2.0

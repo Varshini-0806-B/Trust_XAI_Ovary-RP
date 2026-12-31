@@ -1,0 +1,69 @@
+{
+  "checkpoint": "checkpoints\\seg_guided_hybrid_best.pt",
+  "num_samples_explained": 4,
+  "elapsed_seconds": 56.71,
+  "shap_method": "PartitionExplainer (blur(16,16) masker)",
+  "shap_max_evals": 64,
+  "samples": [
+    {
+      "sample_id": "4",
+      "dataset_index": 0,
+      "true_class": "Simple_Cyst",
+      "pred_class": "Normal_Ovary",
+      "confidence": 0.8758,
+      "correct": false,
+      "stream_weights": {
+        "cnn_orig": 0.0024,
+        "cnn_tumor": 0.9917,
+        "vit_global": 0.0059
+      },
+      "vit_layers": 12,
+      "shap_max_evals": 64
+    },
+    {
+      "sample_id": "8",
+      "dataset_index": 1,
+      "true_class": "Chocolate_Cyst",
+      "pred_class": "Chocolate_Cyst",
+      "confidence": 0.8965,
+      "correct": true,
+      "stream_weights": {
+        "cnn_orig": 0.0146,
+        "cnn_tumor": 0.9607,
+        "vit_global": 0.0247
+      },
+      "vit_layers": 12,
+      "shap_max_evals": 64
+    },
+    {
+      "sample_id": "21",
+      "dataset_index": 4,
+      "true_class": "Mucinous_Cystadenoma",
+      "pred_class": "Mucinous_Cystadenoma",
+      "confidence": 0.6567,
+      "correct": true,
+      "stream_weights": {
+        "cnn_orig": 0.0039,
+        "cnn_tumor": 0.9886,
+        "vit_global": 0.0075
+      },
+      "vit_layers": 12,
+      "shap_max_evals": 64
+    },
+    {
+      "sample_id": "57",
+      "dataset_index": 9,
+      "true_class": "Teratoma",
+      "pred_class": "Normal_Ovary",
+      "confidence": 0.4245,
+      "correct": false,
+      "stream_weights": {
+        "cnn_orig": 0.0035,
+        "cnn_tumor": 0.9876,
+        "vit_global": 0.0089
+      },
+      "vit_layers": 12,
+      "shap_max_evals": 64
+    }
+  ]
+}

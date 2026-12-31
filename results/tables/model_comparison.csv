@@ -1,0 +1,4 @@
+display_name,backbone,best_epoch,best_val_f1_macro,best_val_accuracy,accuracy,precision_macro,recall_macro,f1_macro,f1_weighted,roc_auc_macro,roc_auc_weighted
+EfficientNet-B0,efficientnet_b0,10,0.6553,0.6968,0.6968,0.5963,0.6042,0.598,0.7022,0.8835,0.9142
+ViT-S/16,vit_small_patch16_224,14,0.6215,0.6923,0.6561,0.6071,0.5954,0.5881,0.6542,0.9045,0.9127
+Hybrid CNN-ViT,efficientnet_b0 + vit_small_patch16_224,19,0.5978,0.6968,0.7014,0.6222,0.6139,0.6142,0.6974,0.8737,0.9099

@@ -1,0 +1,162 @@
+{
+  "four_way_comparison": [
+    {
+      "model": "EfficientNet-B0 (CNN-only)",
+      "ablation_stage": "1. CNN-only",
+      "accuracy": 0.6968,
+      "precision_macro": 0.5963,
+      "recall_macro": 0.6042,
+      "f1_macro": 0.598,
+      "roc_auc_macro": 0.8835,
+      "ece": 0.1017,
+      "brier_score": 0.4641,
+      "nll": 1.0338,
+      "aurc": 0.1803
+    },
+    {
+      "model": "ViT-S/16 (ViT-only)",
+      "ablation_stage": "2. ViT-only",
+      "accuracy": 0.6561,
+      "precision_macro": 0.6071,
+      "recall_macro": 0.5954,
+      "f1_macro": 0.5881,
+      "roc_auc_macro": 0.9045,
+      "ece": 0.0814,
+      "brier_score": 0.4946,
+      "nll": 1.068,
+      "aurc": 0.2202
+    },
+    {
+      "model": "Hybrid CNN-ViT",
+      "ablation_stage": "3. CNN-ViT Hybrid",
+      "accuracy": 0.7014,
+      "precision_macro": 0.6222,
+      "recall_macro": 0.6139,
+      "f1_macro": 0.6142,
+      "roc_auc_macro": 0.8737,
+      "ece": 0.1045,
+      "brier_score": 0.4672,
+      "nll": 1.0652,
+      "aurc": 0.1945
+    },
+    {
+      "model": "Seg-Guided Hybrid CNN-ViT",
+      "ablation_stage": "4. Hybrid + Seg Guidance",
+      "accuracy": 0.6516,
+      "precision_macro": 0.6422,
+      "recall_macro": 0.5711,
+      "f1_macro": 0.5833,
+      "roc_auc_macro": 0.8699,
+      "ece": 0.0985,
+      "brier_score": 0.5216,
+      "nll": 1.1598,
+      "aurc": 0.2061
+    }
+  ],
+  "ablation_study": [
+    {
+      "model": "EfficientNet-B0 (CNN-only)",
+      "ablation_stage": "1. CNN-only",
+      "accuracy": 0.6968,
+      "precision_macro": 0.5963,
+      "recall_macro": 0.6042,
+      "f1_macro": 0.598,
+      "roc_auc_macro": 0.8835,
+      "ece": 0.1017,
+      "brier_score": 0.4641,
+      "nll": 1.0338,
+      "aurc": 0.1803
+    },
+    {
+      "model": "ViT-S/16 (ViT-only)",
+      "ablation_stage": "2. ViT-only",
+      "accuracy": 0.6561,
+      "precision_macro": 0.6071,
+      "recall_macro": 0.5954,
+      "f1_macro": 0.5881,
+      "roc_auc_macro": 0.9045,
+      "ece": 0.0814,
+      "brier_score": 0.4946,
+      "nll": 1.068,
+      "aurc": 0.2202
+    },
+    {
+      "model": "Hybrid CNN-ViT",
+      "ablation_stage": "3. CNN-ViT Hybrid",
+      "accuracy": 0.7014,
+      "precision_macro": 0.6222,
+      "recall_macro": 0.6139,
+      "f1_macro": 0.6142,
+      "roc_auc_macro": 0.8737,
+      "ece": 0.1045,
+      "brier_score": 0.4672,
+      "nll": 1.0652,
+      "aurc": 0.1945
+    },
+    {
+      "model": "Seg-Guided Hybrid CNN-ViT",
+      "ablation_stage": "4. Hybrid + Seg Guidance",
+      "accuracy": 0.6516,
+      "precision_macro": 0.6422,
+      "recall_macro": 0.5711,
+      "f1_macro": 0.5833,
+      "roc_auc_macro": 0.8699,
+      "ece": 0.0985,
+      "brier_score": 0.5216,
+      "nll": 1.1598,
+      "aurc": 0.2061
+    },
+    {
+      "model": "Seg-Guided Hybrid + MC Dropout + Temp Scaling (Full Test)",
+      "ablation_stage": "5a. Hybrid + Seg + Uncertainty (Full)",
+      "accuracy": 0.6561,
+      "precision_macro": 0.6445,
+      "recall_macro": 0.5802,
+      "f1_macro": 0.591,
+      "roc_auc_macro": 0.8647,
+      "ece": 0.1165,
+      "brier_score": 0.5178,
+      "nll": 1.1504,
+      "aurc": 0.2074
+    },
+    {
+      "model": "Seg-Guided Hybrid + Trust Gate (Cov=57.5%)",
+      "ablation_stage": "5b. Hybrid + Seg + Trust Gate (Selective)",
+      "accuracy": 0.7559,
+      "precision_macro": null,
+      "recall_macro": null,
+      "f1_macro": null,
+      "roc_auc_macro": null,
+      "ece": null,
+      "brier_score": null,
+      "nll": null,
+      "aurc": 0.2074
+    }
+  ],
+  "segmentation_attention_unet": {
+    "dice": 0.8078125007186175,
+    "dice_std": 0.19492983974231679,
+    "iou": 0.7137524215376421,
+    "iou_std": 0.22511272839485916,
+    "precision": 0.818869839424401,
+    "recall": 0.8595654580795332,
+    "specificity": 0.9790363091176688,
+    "global_dice": 0.8688118788251111,
+    "global_iou": 0.7680525127179862,
+    "global_precision": 0.8716223981610988,
+    "global_recall": 0.8660194260983647,
+    "global_specificity": 0.978863214887502,
+    "test_samples": 221,
+    "best_epoch": 48,
+    "best_val_dice": 0.815615945001021,
+    "threshold": 0.5
+  },
+  "uncertainty_trust_summary": {
+    "fitted_temperature": 1.1365443468093872,
+    "entropy_threshold": 1.2940505743026733,
+    "test_coverage": 0.5746606334841629,
+    "test_accepted_accuracy": 0.7559055118110236,
+    "test_flagged_count": 94,
+    "test_flagged_error_rate": 0.4787234042553192
+  }
+}

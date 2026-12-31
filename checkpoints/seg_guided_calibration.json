@@ -1,0 +1,25 @@
+{
+  "checkpoint": "checkpoints\\seg_guided_hybrid_best.pt",
+  "mc_dropout_samples": 20,
+  "fitted_temperature": 1.1365443468093872,
+  "entropy_threshold": 1.2940505743026733,
+  "min_coverage_constraint": 0.5,
+  "validation_threshold_selection": {
+    "threshold_metric": "predictive_entropy",
+    "entropy_threshold": 1.2940505743026733,
+    "selection_criterion": "validation_youden_j_with_min_coverage",
+    "min_coverage_constraint": 0.5,
+    "val_youden_j": 0.2984,
+    "val_error_recall_tpr": 0.641,
+    "val_false_flag_rate_fpr": 0.3427,
+    "val_coverage": 0.552,
+    "val_accepted_accuracy": 0.7705,
+    "val_flagged_error_rate": 0.5051,
+    "val_full_accuracy": 0.6471,
+    "elevated_uncertainty_message": "Prediction uncertainty is elevated. Expert review is recommended.",
+    "normal_uncertainty_message": "Prediction uncertainty is within the validation-calibrated range."
+  },
+  "elevated_uncertainty_message": "Prediction uncertainty is elevated. Expert review is recommended.",
+  "normal_uncertainty_message": "Prediction uncertainty is within the validation-calibrated range.",
+  "clinical_disclaimer": "Model confidence is a calibrated statistical score and must not be interpreted as a standalone clinical probability of disease."
+}

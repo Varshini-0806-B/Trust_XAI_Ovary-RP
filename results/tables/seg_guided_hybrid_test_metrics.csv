@@ -1,0 +1,2 @@
+model_key,backbone_name,best_epoch,best_val_f1_macro,best_val_accuracy,test_samples,accuracy,precision_macro,recall_macro,f1_macro,precision_weighted,recall_weighted,f1_weighted,roc_auc_macro,roc_auc_weighted
+seg_guided_hybrid,shared efficientnet_b0 (orig+tumor) + vit_small_patch16_224,15,0.5653897333619943,0.6470588235294118,221,0.6515837104072398,0.6421804531391396,0.5711019556423969,0.5833311241818762,0.6742804730441819,0.6515837104072398,0.6441168780910135,0.8698693306162277,0.9016427847998876
